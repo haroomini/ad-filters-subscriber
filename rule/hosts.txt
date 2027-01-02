@@ -1,4 +1,4 @@
 [ADFS Adblock List]
 ! Title: hosts.txt
-! Last Modified: 2027-01-02 12:32:08
+! Last Modified: 2027-01-02 23:00:08
 ! Homepage: https://github.com/fordes123/ad-filters-subscriber/
